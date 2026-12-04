@@ -3,6 +3,22 @@
 declare(strict_types=1);
 
 require __DIR__ . '/../src/helpers.php';
+require __DIR__ . '/../src/contact.php';
+
+$values = contactValues($_POST);
+$errors = [];
+
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    $errors = validateContact($_POST);
+
+    if ($errors === []) {
+        // Demo only: a real site would send or save the message here.
+        header('Location: thank-you.php', true, 303);
+        exit;
+    }
+
+    http_response_code(422);
+}
 ?>
 <!doctype html>
 <html lang="en">
@@ -27,9 +43,7 @@ require __DIR__ . '/../src/helpers.php';
             <h2>Pricing</h2>
         </section>
 
-        <section class="section container" id="contact">
-            <h2>Contact</h2>
-        </section>
+        <?php require __DIR__ . '/../src/sections/contact.php'; ?>
     </main>
 </body>
 </html>
