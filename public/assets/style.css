@@ -255,3 +255,29 @@ a { color: inherit; }
     .pos { grid-template-columns: 1.35fr 1fr; }
     .pos__cart { border-top: 0; border-left: 1px solid var(--line); }
 }
+
+/* Features */
+.features { display: grid; gap: 1rem; margin-top: 2.5rem; }
+
+.feature {
+    padding: clamp(1.5rem, 3vw, 2.25rem);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+}
+
+.feature .icon { width: 2.75rem; height: 2.75rem; color: var(--accent); }
+.feature h3 { margin-top: 1.5rem; font-size: 1.4rem; }
+.feature p { max-width: 42ch; margin-top: 0.5rem; color: var(--muted); }
+
+/* The first and last cards are highlighted, and wider on large screens */
+.feature:first-child, .feature:last-child { border-color: transparent; background: var(--accent-soft); }
+
+@media (min-width: 640px) {
+    .features { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 1024px) {
+    .features { grid-template-columns: repeat(3, 1fr); }
+    .feature:first-child, .feature:last-child { grid-column: span 2; }
+}
