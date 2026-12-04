@@ -21,9 +21,7 @@ require __DIR__ . '/../src/helpers.php';
     <main>
         <?php require __DIR__ . '/../src/sections/hero.php'; ?>
 
-        <section class="section container" id="features">
-            <h2>Features</h2>
-        </section>
+        <?php require __DIR__ . '/../src/sections/features.php'; ?>
 
         <section class="section container" id="pricing">
             <h2>Pricing</h2>
