@@ -28,3 +28,12 @@ PHP 8.3, HTML, CSS and JavaScript. No database is needed.
 
 GitHub Actions runs `.github/workflows/ci.yml` on every push to `main`, `feature/**` and `bugfix/**`, and on every pull request to `main`.
 It runs `php -l` on every PHP file and fails if any file has a syntax error.
+It also runs the contact form tests and fails if any test fails.
+
+## Tests
+
+```
+php tests/contact_test.php
+```
+
+The tests check the contact form rules in `src/contact.php`, including an empty name, an invalid email, an empty message and valid input.
