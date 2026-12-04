@@ -7,4 +7,6 @@
             <a class="button button--quiet" href="#features">See features</a>
         </div>
     </div>
+
+    <?php require __DIR__ . '/pos-demo.php'; ?>
 </section>
