@@ -43,5 +43,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
         <?php require __DIR__ . '/../src/sections/contact.php'; ?>
     </main>
+
+    <?php require __DIR__ . '/../src/sections/footer.php'; ?>
 </body>
 </html>
