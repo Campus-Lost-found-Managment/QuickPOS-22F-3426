@@ -11,6 +11,7 @@ require __DIR__ . '/../src/helpers.php';
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>QuickPOS | Point of sale for small shops</title>
     <meta name="description" content="QuickPOS helps small shops sell, track stock and know their customers.">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="assets/style.css">
     <script src="assets/main.js" defer></script>
 </head>
