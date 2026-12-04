@@ -39,9 +39,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
         <?php require __DIR__ . '/../src/sections/features.php'; ?>
 
-        <section class="section container" id="pricing">
-            <h2>Pricing</h2>
-        </section>
+        <?php require __DIR__ . '/../src/sections/pricing.php'; ?>
 
         <?php require __DIR__ . '/../src/sections/contact.php'; ?>
     </main>

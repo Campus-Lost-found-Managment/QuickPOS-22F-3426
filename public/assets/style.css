@@ -314,3 +314,27 @@ a { color: inherit; }
 /* Thank-you page */
 .thanks { display: grid; align-content: center; justify-items: start; gap: 1.25rem; min-height: 100dvh; }
 .thanks h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); }
+
+/* Pricing: one panel with three plans */
+.plans {
+    display: grid;
+    margin-top: 2.5rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+}
+
+.plan { display: flex; flex-direction: column; padding: clamp(1.5rem, 3vw, 2.25rem); }
+.plan--highlight { background: var(--accent-soft); }
+.plan h3 { font-size: 1.4rem; }
+.plan__for { margin-top: 0.35rem; color: var(--muted); }
+.plan__price { margin-top: 1.5rem; font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; }
+.plan__price span { color: var(--muted); font-size: 1rem; font-weight: 450; letter-spacing: 0; }
+.plan ul { display: grid; gap: 0.6rem; margin: 1.5rem 0 2rem; padding: 0; list-style: none; }
+.plan li { display: flex; align-items: center; gap: 0.6rem; }
+.plan li .icon { width: 1.2rem; height: 1.2rem; color: var(--accent); }
+.plan .button { margin-top: auto; }
+
+@media (min-width: 860px) {
+    .plans { grid-template-columns: repeat(3, 1fr); }
+}
