@@ -7,7 +7,7 @@ Semester project for CS4002 Fundamentals of Software Project Management, FAST-NU
 
 | Name | Roll number | Group |
 |---|---|---|
-| Abdul Haseeb | 22F-3426 | Individual (no group ID) |
+| Abdul Haseeb Ahmad | 22F-3426 | Individual (no group ID) |
 
 ## Technologies
 
@@ -23,3 +23,8 @@ PHP 8.3, HTML, CSS and JavaScript. No database is needed.
    ```
 
 3. Open http://localhost:8000
+
+## Continuous integration
+
+GitHub Actions runs `.github/workflows/ci.yml` on every push to `main`, `feature/**` and `bugfix/**`, and on every pull request to `main`.
+It runs `php -l` on every PHP file and fails if any file has a syntax error.
