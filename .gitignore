@@ -1,0 +1,9 @@
+# Course material and submission files stay out of the repository
+*.pdf
+*.docx
+*.zip
+evidence/
+
+.vscode/
+.idea/
+.env
