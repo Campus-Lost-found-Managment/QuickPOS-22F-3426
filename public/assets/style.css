@@ -136,7 +136,8 @@ a { color: inherit; }
 
 /* Phone menu. Without JavaScript the links simply stay visible. */
 @media (max-width: 767px) {
-    .site-header__inner { flex-wrap: wrap; }
+    .site-header__inner { flex-wrap: wrap; padding-top: 12px; row-gap: 12px; }
+    .js .site-header__inner { align-content: flex-start; }
 
     .site-nav { flex-wrap: wrap; gap: 0.25rem 1.5rem; padding-bottom: 1rem; }
 
